@@ -31,6 +31,10 @@
 - **Painéis de LED:** gabinetes, mapeamento pixel a pixel, rotação, espelho, gabinetes desligados (painel irregular) e cartão de teste com a posição X/Y de cada gabinete para a processadora (NovaLCT, LEDVISION…).
 - **NDI e Spout:** recebe de OBS, vMix, Resolume ou outro PC, e envia cada saída pela rede.
 - **Placa de captura:** recebe de placa de captura HDMI/SDI, captura USB ou câmera.
+- **Alinhar com câmera:** uma webcam filma a parede e o programa acerta cantos, blend e malha sozinho.
+- **Ao vivo:** tela preta com fade, congelar e cenas, com atalhos que funcionam com o Holyrics na frente.
+- **Controle pelo celular:** pelo QR Code, no mesmo Wi-Fi.
+- **Atualização automática:** avisa quando sai versão nova e atualiza com um clique.
 - **Sem limite** de saídas, slices, projetores ou painéis. Qualquer placa de vídeo (NVIDIA, AMD, Intel).
 - **Guia completo** dentro do programa (botão **? Guia** ou F1).
 
