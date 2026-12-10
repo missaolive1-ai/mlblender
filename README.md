@@ -30,6 +30,7 @@
 - **Máscaras:** apaga porta, coluna, púlpito, ou recorta a projeção num formato. Polígono livre com borda suave.
 - **Painéis de LED:** gabinetes, mapeamento pixel a pixel, rotação, espelho, gabinetes desligados (painel irregular) e cartão de teste com a posição X/Y de cada gabinete para a processadora (NovaLCT, LEDVISION…).
 - **NDI e Spout:** recebe de OBS, vMix, Resolume ou outro PC, e envia cada saída pela rede.
+- **Placa de captura:** recebe de placa de captura HDMI/SDI, captura USB ou câmera.
 - **Sem limite** de saídas, slices, projetores ou painéis. Qualquer placa de vídeo (NVIDIA, AMD, Intel).
 - **Guia completo** dentro do programa (botão **? Guia** ou F1).
 
@@ -70,6 +71,9 @@ Sim, foi feito para isso:
 3. O MLBlender captura esse monitor e divide entre os projetores reais, com o blend na emenda.
 
 O Holyrics continua funcionando normalmente. Se ele estiver enviando NDI, também dá para receber por NDI, sem monitor virtual.
+
+**O MLBlender precisa estar no mesmo computador do Holyrics?**
+O ideal é sim: com o monitor virtual não há atraso, perda nem equipamento a mais. Se precisar de dois computadores, ligue a saída HDMI do PC do Holyrics numa **placa de captura** no PC do MLBlender e escolha *Fonte → Placa de captura / câmera*. Também dá por NDI, pela rede.
 
 **Preciso de placa de vídeo especial (Eyefinity, Surround, Mosaic)?**
 Não. Funciona com qualquer placa NVIDIA, AMD ou Intel que suporte DirectX 11. Basta o Windows enxergar os projetores como monitores (modo **Estender**).
