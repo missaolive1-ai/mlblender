@@ -55,15 +55,15 @@
 ## Começo rápido (2 projetores)
 
 1. Ligue os projetores e deixe o Windows em **Estender** (`Win`+`P`).
-2. **Monitor virtual…** → crie o monitor com a resolução total. No Holyrics/ProPresenter, mande o telão para ele.
-3. **Assistente de grade…** → 2 colunas × 1 linha, escolha o monitor de cada projetor.
+2. **Ferramentas → Monitor virtual…** → crie o monitor com a resolução total. No Holyrics/ProPresenter, mande o telão para ele.
+3. **Ferramentas → Assistente de grade…** → 2 colunas × 1 linha, escolha o monitor de cada projetor.
 4. **▶ Saídas ligadas** → ligue **Cartão de teste** e **Modo edição** e alinhe os cantos e o blend.
 5. Desligue o cartão de teste. Pronto.
 
 ## Perguntas frequentes
 
 **O instalador já instala tudo o que precisa?**
-Sim. O programa vem completo: não precisa instalar .NET nem nada à parte. O driver do monitor virtual também vem junto e é instalado só quando você clica em **Monitor virtual…** (o Windows pede permissão de administrador uma vez). A única coisa que não vem junto é o **NDI Runtime**, e ele só é necessário se você for usar NDI. É gratuito, em [ndi.video/tools](https://ndi.video/tools).
+Sim. O programa vem completo: não precisa instalar .NET nem nada à parte. O driver do monitor virtual também vem junto e é instalado só quando você clica em **Ferramentas → Monitor virtual…** (o Windows pede permissão de administrador uma vez). A única coisa que não vem junto é o **NDI Runtime**, e ele só é necessário se você for usar NDI. É gratuito, em [ndi.video/tools](https://ndi.video/tools).
 
 **Funciona sozinho, sem ProPresenter ou Resolume?**
 Sim. O MLBlender faz a parte de blend e mapeamento que você teria nesses programas. Ele não toca vídeo nem mostra letra ou slide: ele pega uma imagem pronta e distribui entre os projetores e painéis. Então você usa junto com o programa que gera o conteúdo (Holyrics, PowerPoint, OBS, vMix, navegador, player de vídeo…). Para alinhar os projetores, ele tem o próprio cartão de teste.
