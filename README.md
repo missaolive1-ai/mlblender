@@ -23,7 +23,8 @@
 
 - **Edge blending:** emenda suave entre projetores, sem a faixa clara no meio. Ajuste de largura, curva, luminância e gama por cor.
 - **Monitor virtual:** cria um monitor "largo" (ex.: 3840×1080) para o Holyrics/ProPresenter projetar, e o MLBlender divide entre os projetores. Sem Eyefinity, Surround ou Mosaic.
-- **Assistente de grade:** 2×1, 3×1, 2×2… calcula slices e blends automaticamente.
+- **Assistente de configuração:** modelos prontos (2/3/4 projetores, grade 2×2, painel de LED, divisor DualHead2Go/TripleHead2Go) — calcula slices e blends automaticamente.
+- **Prévia das saídas:** miniatura de cada projetor/tela na janela principal.
 - **Correção de cantos (keystone)** para projetor torto ou de lado.
 - **Malha (mesh warp)** para parede curva ou irregular, com atalho de **arco** para tela cilíndrica.
 - **Nível de preto:** iguala o preto fora da emenda em cena escura.
@@ -56,7 +57,7 @@
 
 1. Ligue os projetores e deixe o Windows em **Estender** (`Win`+`P`).
 2. **Ferramentas → Monitor virtual…** → crie o monitor com a resolução total. No Holyrics/ProPresenter, mande o telão para ele.
-3. **Ferramentas → Assistente de grade…** → 2 colunas × 1 linha, escolha o monitor de cada projetor.
+3. **Ferramentas → Assistente de configuração…** → modelo "2 projetores lado a lado", escolha o monitor de cada projetor.
 4. **▶ Saídas ligadas** → ligue **Cartão de teste** e **Modo edição** e alinhe os cantos e o blend.
 5. Desligue o cartão de teste. Pronto.
 
